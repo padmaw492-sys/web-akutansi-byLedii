@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Akuntansi Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Web Akuntansi Digital Sederhana</h2>
+
+<label>Pemasukan:</label><br>
+<input type="number" id="income" placeholder="Masukkan pemasukan"><br><br>
+
+<h3>Pengeluaran</h3>
+<input type="text" id="category" placeholder="Kategori (makan, jajan, dll)">
+<input type="number" id="expense" placeholder="Nominal pengeluaran">
+<button onclick="addExpense()">Tambah</button>
+
+<h3>Daftar Pengeluaran</h3>
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Kategori</th>
+            <th>Nominal</th>
+        </tr>
+    </thead>
+    <tbody id="expenseList"></tbody>
+</table>
+
+<h3>Ringkasan</h3>
+<p id="summary"></p>
+<p id="suggestion"></p>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+input, button {
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    cursor: pointer;
+}
+table {
+    width: 100%;
+    background: white;
+    margin-top: 10px;
+}
+
+th {
+    background: #ddd;
+}
